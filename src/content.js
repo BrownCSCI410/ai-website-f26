@@ -103,6 +103,7 @@ export const sections = [
         'Homework 7: Neural Networks': 'https://hackmd.io/@cs410/rya8SnKdfx',
         'Homework 8: Reinforcement Learning': 'https://hackmd.io/@cs410/rJEZQliuMg',
         'Final Project: Part 1': 'https://hackmd.io/@cs410/Bk2xOOfCfe',
+        'Final Project: Part 2': 'https://hackmd.io/@cs410/BkHtuuMCGe',
       },
       rows: [
         ['Homework 1: Uninformed Search', '9/10', '9/20', [
