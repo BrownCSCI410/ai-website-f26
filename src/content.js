@@ -132,7 +132,9 @@ export const sections = [
           { label: 'Sign up sheet', href: 'https://docs.google.com/spreadsheets/d/1QJsCl3MxIeqAS1x6Tl77ZTE23wHKQdNVStlPAQALrY8/edit?usp=sharing' },
         ]],
         ['Final Project: Part 1', '11/18', '11/24', '-'],
-        ['Final Project: Part 2', '11/20', '12/6', '-'],
+        ['Final Project: Part 2', '11/20', '12/6', [
+          { label: 'Sign up sheet (same as FP1)', href: 'https://docs.google.com/spreadsheets/d/1i7kKxkbvXQmetxAS1Xrtjri-FOmXFMMODq8UjMDI5OA/edit?usp=sharing' },
+        ]],
         ['Homework 9: Planning and Game Playing with LLMs', '12/2', '12/7', '-'],
         ['Final Project: Part 3', '12/7', '12/14', '-'],
       ],
