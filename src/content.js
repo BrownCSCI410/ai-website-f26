@@ -105,7 +105,7 @@ export const sections = [
         'Homework 9: Planning and Game Playing with LLMs': 'https://hackmd.io/@cs410/rJlc5BZ1Ql',
         'Final Project: Part 1': 'https://hackmd.io/@cs410/Bk2xOOfCfe',
         'Final Project: Part 2': 'https://hackmd.io/@cs410/BkHtuuMCGe',
-        'Final Project: Part 3': 'https://hackmd.io/@cs410/Sk4audG0zx',
+        
       },
       rows: [
         ['Homework 1: Uninformed Search', '9/10', '9/20', [
